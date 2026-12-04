@@ -11,10 +11,11 @@ pub fn terminal_size() -> Size?
 // Errors
 
 // Types and methods
+#derive(Eq, @debug.Debug)
 pub struct Size {
-  columns : Int
-  rows : Int
-} derive(Eq, @debug.Debug)
+  columns : Int32
+  rows : Int32
+}
 pub fn Size::equal(Self, Self) -> Bool
 pub fn Size::not_equal(Self, Self) -> Bool
 pub fn Size::output(Self, &Logger) -> Unit

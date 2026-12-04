@@ -29,10 +29,11 @@ extern "C" fn terminal_size_probe_ffi(stream_kind : Int32) -> Bytes = "mb_termin
 /// MoonBit than wrapping each dimension in its own numeric newtype.
 ///
 /// Values returned by `terminal_size()` are always positive.
+#derive(Eq, Debug)
 pub struct Size {
   columns : Int32
   rows : Int32
-} derive(Eq, Debug)
+}
 
 ///|
 pub extend Size with Eq::{equal, not_equal}
